@@ -23,7 +23,7 @@ The goal is to visualize sales trends, regional performance, and the relationshi
 - Interactivity available via filters/highlights.  
 
 -- Files
-- `sales_dashboard.twbx` → Tableau packaged workbook containing charts + dashboard.  
+- `line_chart_project.twbx` → Tableau packaged workbook containing charts + dashboard.  
 -How to Open
 1. Download the `.twbx` file.  
 2. Open in **Tableau Desktop** (or Tableau Public).  
